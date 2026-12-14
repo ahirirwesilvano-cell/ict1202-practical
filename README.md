@@ -15,3 +15,6 @@ This repository is for learning and practising Git and GitHub.
 - Pulling updates
 - Managing branches
 - Collaborating with other students
+## Practical Progress
+
+I have successfully learned how to clone a repository, create a file, commit changes and push my work to GitHub.
