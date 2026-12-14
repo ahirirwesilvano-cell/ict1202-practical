@@ -28,3 +28,10 @@ I have successfully learned how to clone a repository, create a file, commit cha
 ## Skills Acquired
 
 I can now manage project files, track changes and synchronize my local repository with GitHub.
+## Branch Management
+
+I have successfully created a new branch
+called practice-branch.
+
+This branch allows me to make changes
+without affecting the main branch.
