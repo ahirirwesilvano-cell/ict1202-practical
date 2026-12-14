@@ -18,3 +18,13 @@ This repository is for learning and practising Git and GitHub.
 ## Practical Progress
 
 I have successfully learned how to clone a repository, create a file, commit changes and push my work to GitHub.
+## Tools Used
+
+- Git
+- GitHub
+- GitHub Desktop
+- Visual Studio Code
+
+## Skills Acquired
+
+I can now manage project files, track changes and synchronize my local repository with GitHub.
