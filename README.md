@@ -35,3 +35,13 @@ called practice-branch.
 
 This branch allows me to make changes
 without affecting the main branch.
+## Git Command Line Practice
+
+I have learned how to use Git commands
+to manage my repository.
+
+Commands practised:
+- git status
+- git log --oneline
+- git branch
+- git switch -c
